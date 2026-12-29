@@ -103,6 +103,7 @@ export function Footer() {
                 { label: "Blog", href: "/blog" },
                 { label: "FAQ", href: "/faq" },
                 { label: "Contact", href: "/contact" },
+                { label: "Gift Cards", href: "/gift-cards" },
                 { label: "Book Now", href: "/book" },
               ].map((l) => (
                 <li key={l.href}>

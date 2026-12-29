@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/services`, priority: 0.9 },
     { url: `${BASE_URL}/pricing`, priority: 0.9 },
     { url: `${BASE_URL}/book`, priority: 0.9 },
+    { url: `${BASE_URL}/gift-cards`, priority: 0.8 },
     { url: `${BASE_URL}/service-areas`, priority: 0.8 },
     { url: `${BASE_URL}/about`, priority: 0.7 },
     { url: `${BASE_URL}/gallery`, priority: 0.7 },

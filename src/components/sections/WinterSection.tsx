@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Snowflake, Plug, Droplets, Check } from "lucide-react";
 import { BUSINESS } from "@/lib/constants";
 
@@ -64,6 +65,12 @@ export function WinterSection() {
             >
               Book a Winter Interior Detail
             </a>
+            <p className="text-gray-500 text-xs text-center mt-3">
+              Buying for someone else?{" "}
+              <Link href="/gift-cards" className="text-[#C9A84C] hover:underline">
+                Give a gift card
+              </Link>
+            </p>
           </div>
         </div>
       </div>
