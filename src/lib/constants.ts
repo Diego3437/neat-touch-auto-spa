@@ -400,8 +400,8 @@ export const PRICING = [
   },
   {
     name: "Interior + Exterior",
-    sedanPrice: "$300",
-    suvPrice: "$320",
+    sedanPrice: "$320",
+    suvPrice: "$340",
     includes: [
       ...INTERIOR_INCLUDES,
       "Exterior hand wash & dry",

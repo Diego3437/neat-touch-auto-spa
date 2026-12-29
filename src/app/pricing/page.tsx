@@ -226,7 +226,7 @@ export default function PricingPage() {
           <p className="text-gray-600 leading-relaxed mb-4">
             Mobile car detailing prices vary depending on vehicle size, condition, and the
             services you need. Our Full Interior Detail starts at $240 for sedans and $260 for
-            SUVs and larger vehicles, and our Interior + Exterior package starts at $300. Add-ons
+            SUVs and larger vehicles, and our Interior + Exterior package starts at $320. Add-ons
             like pet hair removal, odor treatment, carpet extraction, and seat shampoo are priced
             based on what your vehicle needs — and we&apos;ll always give you an honest
             recommendation before you book.
