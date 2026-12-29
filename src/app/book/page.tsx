@@ -81,7 +81,9 @@ export default function BookPage() {
           <div className="flex items-start gap-3 bg-amber-950/30 border border-amber-900/50 px-5 py-4 mb-8">
             <AlertCircle size={18} className="text-amber-400 flex-shrink-0 mt-0.5" />
             <p className="text-amber-300 text-sm">
-              <strong>Important:</strong> Our mobile service requires access to a water spigot (garden hose connection) and a standard 110V electrical outlet at your service location.
+              <strong>Good to know:</strong> For an interior detail we only need a standard 110V
+              outlet near the vehicle — a garage outlet is perfect, even in winter. If you add an
+              exterior wash, an outdoor water spigot helps too.
             </p>
           </div>
 

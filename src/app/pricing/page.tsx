@@ -13,7 +13,7 @@ export const revalidate = 3600;
 export const metadata = buildMetadata({
   title: "Pricing | Mobile Auto Detailing | Neat Touch Auto Spa",
   description:
-    "Transparent mobile interior auto detailing pricing for the Chicago suburbs. Full interior details from $220 (sedan) and $240 (SUV, truck & minivan). Optional exterior add-ons available on request.",
+    "Transparent mobile interior auto detailing pricing for the Chicago suburbs. Full interior details from $240 (sedan) and $260 (SUV, truck & minivan). Optional exterior add-ons available on request.",
   path: "/pricing",
   keywords: [
     "mobile auto detailing prices Chicago suburbs",
@@ -225,7 +225,7 @@ export default function PricingPage() {
           </h2>
           <p className="text-gray-600 leading-relaxed mb-4">
             Mobile car detailing prices vary depending on vehicle size, condition, and the
-            services you need. Our Full Interior Detail starts at $220 for sedans and $240 for
+            services you need. Our Full Interior Detail starts at $240 for sedans and $260 for
             SUVs and larger vehicles, and our Interior + Exterior package starts at $300. Add-ons
             like pet hair removal, odor treatment, carpet extraction, and seat shampoo are priced
             based on what your vehicle needs — and we&apos;ll always give you an honest

@@ -18,7 +18,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "A straight, transparent answer to what car detailing costs in Naperville — real prices for interior and interior + exterior, what changes the price, and what's included.",
     metaTitle: "How Much Does Car Detailing Cost in Naperville, IL? | Neat Touch Auto Spa",
     metaDescription:
-      "Car detailing prices in Naperville, IL: interior detailing from $220, interior + exterior from $300. See what's included, what affects the cost, and how long it takes.",
+      "Car detailing prices in Naperville, IL: interior detailing from $240, interior + exterior from $300. See what's included, what affects the cost, and how long it takes.",
     tags: ["Naperville", "pricing", "car detailing cost"],
     content: `
 # How Much Does Car Detailing Cost in Naperville, IL?
@@ -29,7 +29,7 @@ If you've searched "car detailing cost Naperville" or "average cost of car detai
 
 At Neat Touch Auto Spa, our pricing is simple and the same across every suburb we serve — there is no travel surcharge for Naperville:
 
-- **Full Interior Detail:** $220 for sedans, $240 for SUVs and larger vehicles
+- **Full Interior Detail:** $240 for sedans, $260 for SUVs and larger vehicles
 - **Interior + Exterior:** $300 for sedans, $320 for SUVs and larger vehicles
 
 The Interior + Exterior package adds an exterior hand wash and dry, spray wax, tire cleaning and shine, and exterior windows on top of the complete interior service.
@@ -128,7 +128,7 @@ Popular add-ons include pet hair removal, odor treatment, carpet extraction, and
 
 Our pricing is consistent across every suburb we serve — there are no travel surcharges for Naperville:
 
-- **Full Interior Detail:** $220 sedan / $240 SUV and larger
+- **Full Interior Detail:** $240 sedan / $260 SUV and larger
 - **Interior + Exterior package:** $300 sedan / $320 SUV — adds a hand wash, spray wax, tire cleaning and shine, and exterior windows
 
 If you're not sure what your vehicle needs, send us a few photos before booking and we'll give you an honest recommendation — no pressure to add services you don't need.
@@ -161,7 +161,7 @@ If you've searched "interior car detailing Naperville" and found wildly differen
 
 At Neat Touch Auto Spa, our pricing is simple and the same across every suburb — no travel surcharge for Naperville:
 
-- **Full Interior Detail:** $220 for sedans, $240 for SUVs and larger vehicles
+- **Full Interior Detail:** $240 for sedans, $260 for SUVs and larger vehicles
 - **Interior + Exterior package:** $300 for sedans, $320 for SUVs
 
 The Interior + Exterior package adds an exterior hand wash and dry, spray wax, tire cleaning and shine, and exterior windows on top of the complete interior service.

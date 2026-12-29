@@ -8,14 +8,14 @@ const SETUP_ITEMS = [
     text: "Home driveway, office lot, townhome, condo or apartment community when mobile service is allowed.",
   },
   {
-    icon: Droplets,
-    title: "Water Access Required",
-    text: "A standard outdoor water spigot or hose hookup helps us perform a proper hand wash and rinse.",
+    icon: Plug,
+    title: "All We Need Is an Outlet",
+    text: "For interior detailing, a regular 110V outlet near the vehicle is all it takes — a garage outlet works perfectly, even in winter.",
   },
   {
-    icon: Plug,
-    title: "Power Access Required",
-    text: "A regular 110V outlet near the vehicle powers vacuums, extractors and professional detailing tools.",
+    icon: Droplets,
+    title: "Water Only for Exterior",
+    text: "Adding an exterior wash? An outdoor spigot helps. Interior-only details don't need one — so we can work right in your garage year-round.",
   },
   {
     icon: ShieldCheck,

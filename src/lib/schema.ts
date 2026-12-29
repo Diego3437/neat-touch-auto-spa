@@ -59,11 +59,19 @@ export function localBusinessSchema() {
     },
     review: REVIEWS.slice(0, 5).map((r) => ({
       "@type": "Review",
+      // Google flags nested reviews without an explicit itemReviewed, so each
+      // review points back at the business entity by @id.
+      itemReviewed: {
+        "@type": "LocalBusiness",
+        "@id": BUSINESS_ID,
+        name: BUSINESS.name,
+      },
       author: { "@type": "Person", name: r.name },
       reviewRating: {
         "@type": "Rating",
         ratingValue: r.rating,
         bestRating: 5,
+        worstRating: 1,
       },
       reviewBody: r.text,
     })),
@@ -178,6 +186,43 @@ export function servicesCatalogSchema() {
         provider: { "@id": BUSINESS_ID },
       },
     })),
+  };
+}
+
+/**
+ * VideoObject — required for Google to index a self-hosted <video>. Without it
+ * the video is crawled but stays out of the video index.
+ */
+export function videoObjectSchema({
+  name,
+  description,
+  contentPath,
+  thumbnailPath,
+  uploadDate,
+  duration,
+  pagePath,
+}: {
+  name: string;
+  description: string;
+  contentPath: string;
+  thumbnailPath: string;
+  uploadDate: string;
+  duration: string;
+  pagePath: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": `${BUSINESS.url}${pagePath}#video`,
+    name,
+    description,
+    thumbnailUrl: [`${BUSINESS.url}${thumbnailPath}`],
+    uploadDate,
+    duration,
+    contentUrl: `${BUSINESS.url}${contentPath}`,
+    embedUrl: `${BUSINESS.url}${pagePath}`,
+    publisher: { "@id": BUSINESS_ID },
+    isFamilyFriendly: true,
   };
 }
 

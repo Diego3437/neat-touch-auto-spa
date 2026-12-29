@@ -4,7 +4,13 @@ import { Check, Phone, Star } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { CITIES, SERVICES, BUSINESS, SERVICE_PAGE_EXCLUDED } from "@/lib/constants";
-import { localBusinessSchema, faqSchema, breadcrumbSchema, webPageSchema } from "@/lib/schema";
+import {
+  localBusinessSchema,
+  faqSchema,
+  breadcrumbSchema,
+  webPageSchema,
+  videoObjectSchema,
+} from "@/lib/schema";
 import { CTASection } from "@/components/sections/CTASection";
 import { buildMetadata } from "@/lib/metadata";
 
@@ -196,7 +202,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "How much does interior detailing cost in Naperville?",
       answer:
-        "Our Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, with the same pricing throughout Naperville and no travel surcharge. If you'd also like the exterior handled, our Interior + Exterior package is $300 for sedans and $320 for SUVs and includes a hand wash, spray wax, tire shine, and exterior windows.",
+        "Our Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, with the same pricing throughout Naperville and no travel surcharge. If you'd also like the exterior handled, our Interior + Exterior package is $300 for sedans and $320 for SUVs and includes a hand wash, spray wax, tire shine, and exterior windows.",
     },
     {
       question: "Do you detail cars near downtown Naperville and the Riverwalk?",
@@ -218,7 +224,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "How much does interior detailing cost in Aurora?",
       answer:
-        "Our Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, with no travel surcharge for Aurora. The Interior + Exterior package (hand wash, spray wax, tire shine, exterior windows) is $300 sedan / $320 SUV.",
+        "Our Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, with no travel surcharge for Aurora. The Interior + Exterior package (hand wash, spray wax, tire shine, exterior windows) is $300 sedan / $320 SUV.",
     },
     {
       question: "Can you get to my Aurora home the same week?",
@@ -245,7 +251,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "How much does mobile detailing cost in Oswego?",
       answer:
-        "Pricing is the same across every area we serve, with no Oswego travel fee: $220 sedan / $240 SUV for a Full Interior Detail, or $300 / $320 for the Interior + Exterior package.",
+        "Pricing is the same across every area we serve, with no Oswego travel fee: $240 sedan / $260 SUV for a Full Interior Detail, or $300 / $320 for the Interior + Exterior package.",
     },
     {
       question: "What do I need to provide for service in Oswego?",
@@ -267,7 +273,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "How much does interior detailing cost in Lombard?",
       answer:
-        "A Full Interior Detail is $220 for sedans and $240 for SUVs, with no travel surcharge for Lombard. The Interior + Exterior package is $300 sedan / $320 SUV.",
+        "A Full Interior Detail is $240 for sedans and $260 for SUVs, with no travel surcharge for Lombard. The Interior + Exterior package is $300 sedan / $320 SUV.",
     },
     {
       question: "Can you detail my car at my Lombard workplace?",
@@ -289,7 +295,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "How much does interior detailing cost in Glenview?",
       answer:
-        "Our Full Interior Detail is $220 sedan / $240 SUV with no Glenview travel surcharge, and the Interior + Exterior package is $300 / $320.",
+        "Our Full Interior Detail is $240 sedan / $260 SUV with no Glenview travel surcharge, and the Interior + Exterior package is $300 / $320.",
     },
     {
       question: "Do you offer recurring maintenance details in Glenview?",
@@ -311,7 +317,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "How much does mobile detailing cost in Deerfield?",
       answer:
-        "Pricing is consistent everywhere we serve, with no Deerfield travel fee: $220 sedan / $240 SUV for a Full Interior Detail, or $300 / $320 for Interior + Exterior.",
+        "Pricing is consistent everywhere we serve, with no Deerfield travel fee: $240 sedan / $260 SUV for a Full Interior Detail, or $300 / $320 for Interior + Exterior.",
     },
     {
       question: "Can you come to my Deerfield home or office on weekdays?",
@@ -328,7 +334,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "How much does interior detailing cost in Warrenville?",
       answer:
-        "Our Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, with no travel surcharge for Warrenville. The Interior + Exterior package is $300 sedan / $320 SUV.",
+        "Our Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, with no travel surcharge for Warrenville. The Interior + Exterior package is $300 sedan / $320 SUV.",
     },
     {
       question: "Can you detail my car at my Warrenville home or office?",
@@ -350,7 +356,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "How much does interior detailing cost in Downers Grove?",
       answer:
-        "A Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, with no travel surcharge for Downers Grove. The Interior + Exterior package is $300 sedan / $320 SUV.",
+        "A Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, with no travel surcharge for Downers Grove. The Interior + Exterior package is $300 sedan / $320 SUV.",
     },
     {
       question: "Can you detail my car at my Downers Grove workplace?",
@@ -426,7 +432,7 @@ const CITY_FAQS: Record<string, { question: string; answer: string }[]> = {
     {
       question: "Is there a minimum spend for service in the Dundee area?",
       answer:
-        "Our core service is a Full Interior Detail, starting at $220. There are no additional travel fees for the Dundee area.",
+        "Our core service is a Full Interior Detail, starting at $240. There are no additional travel fees for the Dundee area.",
     },
   ],
   wheaton: [
@@ -511,7 +517,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Naperville Pricing",
         paragraphs: [
-          "Our pricing is the same across every suburb we serve — there are no travel surcharges for Naperville. A Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles. Want the outside handled too? Our Interior + Exterior package adds a hand wash, spray wax, tire cleaning and shine, and exterior windows for $300 (sedan) or $320 (SUV).",
+          "Our pricing is the same across every suburb we serve — there are no travel surcharges for Naperville. A Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles. Want the outside handled too? Our Interior + Exterior package adds a hand wash, spray wax, tire cleaning and shine, and exterior windows for $300 (sedan) or $320 (SUV).",
           "Popular add-ons for Naperville families include pet hair removal and odor treatment. Not sure what your vehicle needs? Send us a few photos and we'll give you an honest recommendation before you book — no upsells on services you don't need.",
         ],
       },
@@ -537,7 +543,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Aurora Pricing",
         paragraphs: [
-          "Pricing is the same across every area we serve, with no travel surcharge for Aurora: a Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles. The Interior + Exterior package adds a hand wash, spray wax, tire cleaning and shine, and exterior windows for $300 (sedan) or $320 (SUV). Pet hair removal and odor treatment are popular add-ons.",
+          "Pricing is the same across every area we serve, with no travel surcharge for Aurora: a Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles. The Interior + Exterior package adds a hand wash, spray wax, tire cleaning and shine, and exterior windows for $300 (sedan) or $320 (SUV). Pet hair removal and odor treatment are popular add-ons.",
         ],
       },
     ],
@@ -562,7 +568,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Oswego Pricing",
         paragraphs: [
-          "There's no travel surcharge for Oswego. A Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV), adding a hand wash, spray wax, tire shine, and exterior windows.",
+          "There's no travel surcharge for Oswego. A Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV), adding a hand wash, spray wax, tire shine, and exterior windows.",
         ],
       },
     ],
@@ -587,7 +593,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Lombard Pricing",
         paragraphs: [
-          "No travel surcharge for Lombard. A Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles. The Interior + Exterior package — hand wash, spray wax, tire shine, and exterior windows — is $300 (sedan) or $320 (SUV). Carpet extraction is a popular spring add-on for salt-stained mats.",
+          "No travel surcharge for Lombard. A Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles. The Interior + Exterior package — hand wash, spray wax, tire shine, and exterior windows — is $300 (sedan) or $320 (SUV). Carpet extraction is a popular spring add-on for salt-stained mats.",
         ],
       },
     ],
@@ -612,7 +618,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Glenview Pricing",
         paragraphs: [
-          "Pricing is consistent everywhere we serve, with no Glenview travel fee: $220 sedan / $240 SUV for a Full Interior Detail, or $300 / $320 for the Interior + Exterior package. Many Glenview clients also book recurring Maintenance Details on a monthly or bi-monthly schedule.",
+          "Pricing is consistent everywhere we serve, with no Glenview travel fee: $240 sedan / $260 SUV for a Full Interior Detail, or $300 / $320 for the Interior + Exterior package. Many Glenview clients also book recurring Maintenance Details on a monthly or bi-monthly schedule.",
         ],
       },
     ],
@@ -637,7 +643,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Deerfield Pricing",
         paragraphs: [
-          "No travel surcharge for Deerfield. A Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV), adding a hand wash, spray wax, tire shine, and exterior windows.",
+          "No travel surcharge for Deerfield. A Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV), adding a hand wash, spray wax, tire shine, and exterior windows.",
         ],
       },
     ],
@@ -662,7 +668,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Geneva Pricing",
         paragraphs: [
-          "No travel surcharge for Geneva: a Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, and the Interior + Exterior package is $300 / $320.",
+          "No travel surcharge for Geneva: a Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, and the Interior + Exterior package is $300 / $320.",
         ],
       },
     ],
@@ -687,7 +693,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Dundee Pricing",
         paragraphs: [
-          "No travel surcharge for the Dundee area: a Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles. The Interior + Exterior package is $300 (sedan) or $320 (SUV).",
+          "No travel surcharge for the Dundee area: a Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles. The Interior + Exterior package is $300 (sedan) or $320 (SUV).",
         ],
       },
     ],
@@ -712,7 +718,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Schaumburg Pricing",
         paragraphs: [
-          "No travel surcharge for Schaumburg: a Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV), adding a hand wash, spray wax, tire shine, and exterior windows.",
+          "No travel surcharge for Schaumburg: a Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV), adding a hand wash, spray wax, tire shine, and exterior windows.",
         ],
       },
     ],
@@ -737,7 +743,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Warrenville Pricing",
         paragraphs: [
-          "No travel surcharge for Warrenville: a Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV), adding a hand wash, spray wax, tire shine, and exterior windows.",
+          "No travel surcharge for Warrenville: a Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV), adding a hand wash, spray wax, tire shine, and exterior windows.",
         ],
       },
     ],
@@ -762,7 +768,7 @@ const CITY_SECTIONS: Record<
       {
         title: "Transparent Downers Grove Pricing",
         paragraphs: [
-          "No travel surcharge for Downers Grove: a Full Interior Detail is $220 for sedans and $240 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV). Carpet extraction is a popular spring add-on after salt season.",
+          "No travel surcharge for Downers Grove: a Full Interior Detail is $240 for sedans and $260 for SUVs and larger vehicles, and the Interior + Exterior package is $300 (sedan) or $320 (SUV). Carpet extraction is a popular spring add-on after salt season.",
         ],
       },
     ],
@@ -793,7 +799,14 @@ const CITY_TESTIMONIALS: Record<
 // Real recent-work video tied to a city. Vertical, muted, autoplay loop.
 const CITY_VIDEO: Record<
   string,
-  { src: string; poster: string; title: string; blurb: string }
+  {
+    src: string;
+    poster: string;
+    title: string;
+    blurb: string;
+    uploadDate: string;
+    duration: string;
+  }
 > = {
   schaumburg: {
     src: "/video/mercedes-schaumburg.mp4",
@@ -801,6 +814,8 @@ const CITY_VIDEO: Record<
     title: "A Mercedes GLB, Detailed in Schaumburg",
     blurb:
       "Interior and exterior, done on-site at the client's home in Schaumburg — hand wash and finish outside, full interior detail inside. No shop, no drop-off.",
+    uploadDate: "2026-08-27",
+    duration: "PT10S",
   },
 };
 
@@ -876,6 +891,17 @@ export default async function CityPage({ params }: Props) {
     { name: "Service Areas", url: "/service-areas" },
     { name: cityData.name, url: `/service-areas/${city}` },
   ]);
+  const videoLD = cityVideo
+    ? videoObjectSchema({
+        name: `${cityVideo.title} — Mobile Auto Detailing`,
+        description: cityVideo.blurb,
+        contentPath: cityVideo.src,
+        thumbnailPath: cityVideo.poster,
+        uploadDate: cityVideo.uploadDate,
+        duration: cityVideo.duration,
+        pagePath: `/service-areas/${city}`,
+      })
+    : null;
 
   return (
     <>
@@ -884,7 +910,7 @@ export default async function CityPage({ params }: Props) {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@graph": [schemaLD, pageLD, breadcrumbLD, faqLD],
+            "@graph": [schemaLD, pageLD, breadcrumbLD, faqLD, ...(videoLD ? [videoLD] : [])],
           }),
         }}
       />

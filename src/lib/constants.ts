@@ -394,8 +394,8 @@ const INTERIOR_INCLUDES = [
 export const PRICING = [
   {
     name: "Interior Detail",
-    sedanPrice: "$220",
-    suvPrice: "$240",
+    sedanPrice: "$240",
+    suvPrice: "$260",
     includes: INTERIOR_INCLUDES,
   },
   {

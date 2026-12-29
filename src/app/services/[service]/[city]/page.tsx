@@ -308,6 +308,37 @@ export default async function LongTailServiceCityPage({ params }: Props) {
         </div>
       </section>
 
+      {/* Internal link mesh: same service in other cities we serve */}
+      <section className="bg-white border-t border-gray-100 py-12">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-black font-semibold text-lg mb-2">
+            {service.name} in other nearby areas
+          </h2>
+          <p className="text-gray-500 text-sm mb-5">
+            Looking for {service.name.toLowerCase()} near you? We also serve these communities:
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {CITIES.filter(
+              (c) => c.slug !== city.slug && !SERVICE_PAGE_EXCLUDED.includes(c.slug)
+            ).map((c) => (
+              <Link
+                key={c.slug}
+                href={`/services/${service.id}/${c.slug}`}
+                className="border border-gray-200 hover:border-[#C9A84C] hover:text-[#C9A84C] text-gray-700 text-sm px-4 py-2 rounded-full transition-colors"
+              >
+                {service.name} in {c.name}
+              </Link>
+            ))}
+            <Link
+              href={`/service-areas/${city.slug}`}
+              className="border border-[#C9A84C]/40 bg-[#C9A84C]/5 hover:border-[#C9A84C] text-[#C9A84C] text-sm px-4 py-2 rounded-full transition-colors"
+            >
+              All services in {city.name} &rarr;
+            </Link>
+          </div>
+        </div>
+      </section>
+
       <section className="bg-black py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-[#C9A84C] text-sm font-semibold uppercase tracking-[0.2em] mb-4">
